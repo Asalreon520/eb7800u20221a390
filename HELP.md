@@ -1,5 +1,7 @@
 # Getting Started
 
+# Open-source application development
+
 ### Reference Documentation
 
 For further reference, please consider the following sections:
@@ -15,4 +17,21 @@ While most of the inheritance is fine, it also inherits unwanted elements like `
 parent.
 To prevent this, the project POM contains empty overrides for these elements.
 If you manually switch to a different parent and actually want the inheritance, you need to remove those overrides.
+\
+
+### Author
+
+* Eddo Su Caletti
+
+### Code
+
+* U20221A390
+
+# NRC
+
+* 7800
+
+# Githup
+
+*  https://github.com/Asalreon520/eb7800u20221a390.git 
 
