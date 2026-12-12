@@ -9,3 +9,20 @@ import org.sprintframework.data.annotation.CreateDate;
 import org.sprintframework.data.annotation.LastModifiedDate;
 import org.sprintframework.jpa.domain.support.AuditingEntityListener;
 
+import java.time.Instant;
+
+
+@MappedSuperclass
+@EntityListeners(AuditingEntityListener.class)
+@Getter
+@Setter
+public  abstract class AuditableAbstractPerssistenceEntity {
+    @CreatedDate
+    @Column(name = "created_at" , nullable = false , updatable = false)
+    private Instant createdAt;
+    
+    @LastModifiedDate
+    @Colum(name = "update_at" , nullable = false )
+    private  Instant updatedAt;
+
+}
